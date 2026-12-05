@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/b0bc9215-13f6-4042-968f-37fe59d74a23" width="640" alt="Angelica Kauffman, Zeuxis Selecting Models for His Painting of Helen of Troy">
+  <img src="https://github.com/user-attachments/assets/40da4eb6-a067-44b5-a51d-14fed3a4f026" width="640" alt="Angelica Kauffman, Zeuxis Selecting Models for His Painting of Helen of Troy">
   <br>
   <sub>Angelica Kauffman, <i>Zeuxis Selecting Models for His Painting of Helen of Troy</i>, c. 1778. Brown University.</sub>
 </p>
@@ -20,3 +20,4 @@ Asked to paint Helen, Zeuxis found no woman beautiful enough. He chose five, and
 Eikos（εἰκός）是亚里士多德《诗学》里的“或然”：不是已经发生的事，而是可能发生的事。它和 εἰκών（肖像）同根。
 
 宙克西斯要画海伦，找不到一个够美的人，于是挑了五个模特，画出了她们谁都不是的那一个。生成模型亦是如此：从很多样本里学会什么是可能的，再还回一个谁也没说过、却最像的东西。我们造这样的模型，也细看它们，直到不再被它们迷惑。
+
