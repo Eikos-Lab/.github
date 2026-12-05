@@ -1,8 +1,4 @@
 <p align="center">
-  <img src="IMAGE_URL" width="360" alt="Narcissus, attributed to Caravaggio">
-</p>
-
-<p align="center">
   <i>iste ego sum; nec me mea fallit imago.</i><br>
   <sub>That one is me; my image deceives me no longer. (Ovid, <i>Metamorphoses</i> III)</sub>
 </p>
