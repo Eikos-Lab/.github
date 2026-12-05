@@ -1,1 +1,1 @@
-# .github
+Eikos Lab is an AI research lab. Eikos (εἰκός) is Aristotle's word for the probable: not what has happened, but what may happen. It shares its root with eikōn, a likeness. Generative models are made of both: they learn what is likely, and they hand back a likeness. We build such models, and study them closely enough not to be deceived by them.
